@@ -3,7 +3,7 @@
 	"name": "sierravideo-router",
 	"shortname": "sierra-router",
 	"description": "Sierra Video Routers",
-	"version": "0.0.1",
+	"version": "0.0.2",
 	"license": "MIT",
 	"repository": "git+https://github.com/GreatGodApollo/companion-module-sierravideo-router.git",
 	"bugs": "https://github.com/GreatGodApollo/companion-module-sierravideo-router/issues",

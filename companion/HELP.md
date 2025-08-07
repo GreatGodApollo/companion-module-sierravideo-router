@@ -1,4 +1,4 @@
-# Generic TCP and UDP module
+# Kramer/SierraVideo Aspen Matrix Routers
 
 A module to control a Kramer/SierraVideo Aspen Matrix Router.
 
