@@ -1,0 +1,26 @@
+{
+	"id": "sierravideo-router",
+	"name": "sierravideo-router",
+	"shortname": "sierra-router",
+	"description": "Sierra Video Routers",
+	"version": "0.0.1",
+	"license": "MIT",
+	"repository": "git+https://github.com/GreatGodApollo/companion-module-sierravideo-router.git",
+	"bugs": "https://github.com/GreatGodApollo/companion-module-sierravideo-router/issues",
+	"maintainers": [
+		{
+			"name": "Brett Bender",
+			"email": "brett@brettb.xyz"
+		}
+	],
+	"legacyIds": [],
+	"runtime": {
+		"type": "node18",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../index.js"
+	},
+	"manufacturer": "Kramer",
+	"products": ["Aspen 3232HD-3G", "Aspen 7272HD-3G"],
+	"keywords": ["Kramer", "SierraVideo","Matrix", "Router", "Aspen"]
+}
